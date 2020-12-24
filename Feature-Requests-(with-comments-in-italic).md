@@ -1,4 +1,3 @@
 * Option to keep the dial pad displayed on the main screen instead of having to tap the input field, which brings up an alphabetic keyboard before being able to switch to a numpad.  _A new config variable would be needed to tell if soft keyboard is always visible on main screen and, if so, is it by default numeric or alphabetic._
 * Have * and # on the main screen of the numpad with the numbers, instead of on a second screen with other special characters, since these keys are sometimes needed on calls. _EdditText input type `phone` does not have * and # on the main screen.  Would require creating a new custom soft keyboard from scratch._
-* Option to prevent automatic screen rotation on baresip. _A new config variable would be needed, whose value is used by `setRequestedOrientation` in `onCreate` of every activity, since there is no application level API call to set screen location._
 * Dark mode.
