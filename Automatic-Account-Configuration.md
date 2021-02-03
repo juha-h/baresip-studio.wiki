@@ -1,4 +1,4 @@
-When a new account `<username>@<domain>` is added, baresip tries to pre-configure it from file `https://<domain>/baresip/account_config.xml`.  User specific and sensitive configuration items are not included and need to be entered manually.
+When a new account `<user>@<domain>` is added, baresip tries to pre-configure it from file `https://<domain>/baresip/account_config.xml`.  User specific and sensitive configuration items are not included and need to be entered manually.
 
 File `account_config.xml` has the following format:
 ```
