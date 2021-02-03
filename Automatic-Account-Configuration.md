@@ -1,0 +1,58 @@
+When a new account `<username>@<domain>` is added, baresip tries to pre-configure it from file `https://<domain>/baresip/account_config.xml`.  User specific and sensitive configuration items are not included and need to be entered manually.
+
+File `account_config.xml` has the following format:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<account-config>
+  <outbound-proxy-1>sip uri</outbound-proxy-1>
+  <outbound-proxy-2>sip uri</outbound-proxy-2>
+  <register>yes|no</register>
+  <audio-codecs>
+    <audio-codec>audio codec</audio-codec>
+    ...
+  </audio-codecs>
+  <video-codecs>
+    <audio-codec>video codec</audio-codec>
+    ...
+  </video-codecs>
+  <media-encoding>value</media-encoding>
+  <media-nat>value</media-nat>
+  <stun-turn-server>stun|turn uri</stun-turn-server>
+  <voicemail-uri>sip uri</voicemail-uri>
+  <prefer-ipv6-media>yes|no</prefer-ipv6-media>
+  <answer-mode>auto|manual</answer-mode>
+  <voicemail-uri>sip uri</voicemail-uri>
+</account-config>
+```
+If a configuration item is not needed, it can be omitted.  See baresip app Account for possible `audio-codec`, `video-codec`,`media-encoding`, and `media-nat` values.
+
+Below is an example `account_config.xml` file.
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<account-config>
+  <outbound-proxy-1>sip:ob1.example.com:5061;transport=tls</outbound-proxy-1>
+  <outbound-proxy-2>sip:ob2.example.com:5061;transport=tls</outbound-proxy-2>
+  <register>yes</register>
+  <audio-codecs>
+    <audio-codec>opus/16000/1</audio-codec>
+    <audio-codec>AMR-WB/16000/1</audio-codec>
+    <audio-codec>AMR/8000/1</audio-codec>
+    <audio-codec>PCMU/8000/1</audio-codec>
+    <audio-codec>PCMA/8000/1</audio-codec>
+  </audio-codecs>
+  <video-codecs>
+    <audio-codec>AV1</audio-codec>
+    <audio-codec>VP9</audio-codec>
+    <audio-codec>H265</audio-codec>
+    <audio-codec>VP8</audio-codec>
+    <audio-codec>H264</audio-codec>
+  </video-codecs>
+  <media-encoding>ZRTP</media-encoding>
+  <media-nat>STUN</media-nat>
+  <stun-turn-server>stun:stun.l.google.com:19302</stun-turn-server>
+  <voicemail-uri>sip:voicemail@example.com</voicemail-uri>
+  <prefer-ipv6-media>yes</prefer-ipv6-media>
+  <answer-mode>manual</answer-mode>
+  <voicemail-uri>sip:voicemail@example.com</voicemail-uri>
+</account-config>
+```
