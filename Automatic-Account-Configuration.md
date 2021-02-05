@@ -12,7 +12,7 @@ File `account_config.xml` has the following format:
     ...
   </audio-codecs>
   <video-codecs>
-    <audio-codec>video codec</audio-codec>
+    <video-codec>video codec</video-codec>
     ...
   </video-codecs>
   <media-encoding>value</media-encoding>
@@ -41,11 +41,11 @@ Below is an example `account_config.xml` file.
     <audio-codec>PCMA/8000/1</audio-codec>
   </audio-codecs>
   <video-codecs>
-    <audio-codec>AV1</audio-codec>
-    <audio-codec>VP9</audio-codec>
-    <audio-codec>H265</audio-codec>
-    <audio-codec>VP8</audio-codec>
-    <audio-codec>H264</audio-codec>
+    <video-codec>AV1</video-codec>
+    <video-codec>VP9</video-codec>
+    <video-codec>H265</video-codec>
+    <video-codec>VP8</video-codec>
+    <video-codec>H264</video-codec>
   </video-codecs>
   <media-encoding>ZRTP</media-encoding>
   <media-nat>STUN</media-nat>
