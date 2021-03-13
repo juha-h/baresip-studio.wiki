@@ -20,6 +20,7 @@ File `account_config.xml` has the following format:
   <stun-turn-server>stun|turn uri</stun-turn-server>
   <voicemail-uri>sip uri</voicemail-uri>
   <prefer-ipv6-media>yes|no</prefer-ipv6-media>
+  <dtmf-mode>rtp-event|sip-info</dtmf-mode>
   <answer-mode>auto|manual</answer-mode>
   <voicemail-uri>sip uri</voicemail-uri>
 </account-config>
@@ -52,6 +53,7 @@ Below is an example `account_config.xml` file.
   <stun-turn-server>stun:stun.l.google.com:19302</stun-turn-server>
   <voicemail-uri>sip:voicemail@example.com</voicemail-uri>
   <prefer-ipv6-media>yes</prefer-ipv6-media>
+  <dtmf-mode>sip-info</dtmf-mode>
   <answer-mode>manual</answer-mode>
   <voicemail-uri>sip:voicemail@example.com</voicemail-uri>
 </account-config>
