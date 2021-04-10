@@ -1,0 +1,1 @@
+In order to debug SIP related issues, in Settings check Debug and SIP Trace.  Then in device, enable developer mode and in Developer Options, enable USB Debugging.  You can then view baresip related debug messages and SIP requests/replies with command `adb logcat | grep Baresip`.
