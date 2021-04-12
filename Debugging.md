@@ -1,3 +1,9 @@
-In order to debug SIP related issues, in Settings check Debug and SIP Trace. Then in your device, enable developer mode and in Developer Options, enable USB Debugging. After that you can view baresip related debug messages and SIP requests/replies with command `adb logcat | grep Baresip`.
+In order to debug baresip related issues, in baresip Settings check Debug and (if needed) SIP Trace. Then in your Android device, enable developer mode and in Developer Options, enable USB Debugging.
 
-If you experience a crash, try to find its cause and backtrace with command `adb logcat | grep com.tutpro.baresip`.
+After connecting your Android device to your Linux device, you can view baresip related debug messages and, if enabled, SIP requests/replies with command
+
+`adb logcat | grep Baresip`
+
+If you experience a crash, try to find its cause and backtrace with command
+
+`adb logcat | grep com.tutpro.baresip`
