@@ -1,0 +1,8 @@
+Battery consumption depends on weather Battery Optimizations are on or off (See Settings).  In a test where baresip had two registering accounts, battery consumption was in an otherwise idle Android 10 device as follows:
+* with battery optimizations: one percent lost in 126 minutes
+* without battery optimizations: one percent lost in 79 minutes
+
+Your mileage may vary depending on device, Android version, and other factors.
+
+
+
