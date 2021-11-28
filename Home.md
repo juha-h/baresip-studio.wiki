@@ -1,1 +1,1 @@
-Welcome to the baresip-studio Wiki!
+Welcome to baresip-studio Wiki!
