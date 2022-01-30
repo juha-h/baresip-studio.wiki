@@ -42,11 +42,11 @@ Below is an example `account_config.xml` file.
     <audio-codec>PCMA/8000/1</audio-codec>
   </audio-codecs>
   <video-codecs>
-    <video-codec>AV1</video-codec>
     <video-codec>VP9</video-codec>
     <video-codec>H265</video-codec>
     <video-codec>VP8</video-codec>
     <video-codec>H264</video-codec>
+    <video-codec>AV1</video-codec>
   </video-codecs>
   <media-encoding>ZRTP</media-encoding>
   <media-nat>STUN</media-nat>
