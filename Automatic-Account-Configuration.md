@@ -23,6 +23,7 @@ File `account_config.xml` has the following format:
   <dtmf-mode>rtp-event|sip-info</dtmf-mode>
   <answer-mode>auto|manual</answer-mode>
   <voicemail-uri>sip uri</voicemail-uri>
+  <telephony-provider>sip uri hostpart</telephony-provider>
 </account-config>
 ```
 If a configuration item is not needed, it can be omitted.  See baresip app Account for possible `audio-codec`, `video-codec`,`media-encoding`, and `media-nat` values.
@@ -56,5 +57,6 @@ Below is an example `account_config.xml` file.
   <dtmf-mode>sip-info</dtmf-mode>
   <answer-mode>manual</answer-mode>
   <voicemail-uri>sip:voicemail@example.com</voicemail-uri>
+  <telephony-provider>pstn.example.com</telephony-provider>
 </account-config>
 ```
