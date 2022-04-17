@@ -23,6 +23,7 @@ File `account_config.xml` has the following format:
   <dtmf-mode>rtp-event|sip-info</dtmf-mode>
   <answer-mode>auto|manual</answer-mode>
   <voicemail-uri>sip uri</voicemail-uri>
+  <country-code>e.164 country code</country-code>
   <tel-provider>sip uri hostpart</tel-provider>
 </account-config>
 ```
@@ -57,6 +58,7 @@ Below is an example `account_config.xml` file.
   <dtmf-mode>sip-info</dtmf-mode>
   <answer-mode>manual</answer-mode>
   <voicemail-uri>sip:voicemail@example.com</voicemail-uri>
+  <country-code>+1</country-code>
   <tel-provider>pstn.example.com</tel-provider>
 </account-config>
 ```
