@@ -3,6 +3,8 @@ _Can't be implemented, because baresip backup includes objects from Kotlin class
 * Allow enabling/disabling a video direction when call is placed/answered and during call.
 * Allow enabling/disabling selfview during call.
 * Add support for other message media types than the current "text/plain".
+* Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path].
+_Would need to added to baresip lib first._
 
 
 
