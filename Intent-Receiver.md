@@ -7,14 +7,14 @@ AoR of the account is given as value of string extra `aor`.
 
 Examples:
 
-Linux
+Linux shell commands
 ```
 $ adb shell am broadcast -a com.tutpro.baresip.REGISTER -p com.tutpro.baresip \
       --es aor foo@test.tutpro.com
 $ adb shell am broadcast -a com.tutpro.baresip.plus.UNREGISTER -p com.tutpro.baresip.plus \
       --es aor bar@test.tutpro.com
 ```
-Tasker
+Tasker Send Intent values
 ```
 Action: com.tutpro.baresip.REGISTER (/ UNREGISTER)
 Extra: aor:foo@test.tutpro.com
