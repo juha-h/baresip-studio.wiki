@@ -6,7 +6,6 @@ _Can't be implemented, because baresip backup includes objects from Kotlin class
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path].
 _Would need to added to baresip lib first._
 * Implement custom soft keyboard for entering DTMF digits.
-* Add possibility to give each account a name that is shown in account spinner and elsewhere instead of account's address of record.
 
 
 
