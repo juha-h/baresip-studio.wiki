@@ -1,9 +1,10 @@
-Currently `baresip` and `baresip+` apps listen for these two broadcast intent actions to register and un-register accounts:
+Currently `baresip` and `baresip+` apps currently listen for these broadcast intent actions:
 
 * com.tutpro.baresip.[plus.]REGISTER
 * com.tutpro.baresip.[plus.]UNREGISTER
+* com.tutpro.baresip.[plus.]QUIT
 
-AoR of the account is given as value of string extra `aor`.
+In REGISTER and UNREGISTER actions, AoR of the account is given as value of string extra `aor`.
 
 Examples:
 
@@ -13,11 +14,15 @@ $ adb shell am broadcast -a com.tutpro.baresip.REGISTER -p com.tutpro.baresip \
       --es aor foo@test.tutpro.com
 $ adb shell am broadcast -a com.tutpro.baresip.plus.UNREGISTER -p com.tutpro.baresip.plus \
       --es aor bar@test.tutpro.com
+$ adb shell am broadcast -a com.tutpro.baresip.QUIT -p com.tutpro.baresip
 ```
 Tasker Send Intent values
 ```
-Action: com.tutpro.baresip.REGISTER (/ UNREGISTER)
+Action: com.tutpro.baresip.[UN]REGISTER
 Extra: aor:foo@test.tutpro.com
+Package: com.tutpro.baresip
+
+Action: com.tutpro.baresip.QUIT
 Package: com.tutpro.baresip
 ```
 
