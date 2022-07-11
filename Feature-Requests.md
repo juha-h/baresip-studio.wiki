@@ -6,6 +6,8 @@ _Can't be implemented, because baresip backup includes objects from Kotlin class
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path].
 _Would need to added to baresip lib first._
 * Implement custom soft keyboard for entering DTMF digits.
+_Would need to copy Google's deprecated soft keyboard source code to baresip project and when use it do implement
+soft keyboard for DTMF digits._
 
 
 
