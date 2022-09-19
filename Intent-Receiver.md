@@ -1,4 +1,4 @@
-Currently `baresip` and `baresip+` apps currently listen for these broadcast intent actions:
+Currently `baresip` and `baresip+` apps listen for these broadcast intent actions:
 
 * com.tutpro.baresip.[plus.]REGISTER
 * com.tutpro.baresip.[plus.]UNREGISTER
