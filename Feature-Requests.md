@@ -8,7 +8,7 @@ _Would need to added to baresip lib first._
 * Implement custom soft keyboard for entering DTMF digits.
 _Would need to copy Google's deprecated soft keyboard source code to baresip project and when use it do implement
 the soft keyboard._
-
+* Make registration interval configurable.
 
 
 
