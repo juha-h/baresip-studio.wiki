@@ -6,6 +6,7 @@ File `account_config.xml` has the following format:
 <account-config>
   <outbound-proxy-1>sip uri</outbound-proxy-1>
   <outbound-proxy-2>sip uri</outbound-proxy-2>
+  <registration-interval>60-3600</registration-interval>
   <register>yes|no</register>
   <audio-codecs>
     <audio-codec>audio codec</audio-codec>
@@ -35,6 +36,7 @@ Below is an example `account_config.xml` file.
 <account-config>
   <outbound-proxy-1>sip:ob1.example.com:5061;transport=tls</outbound-proxy-1>
   <outbound-proxy-2>sip:ob2.example.com:5061;transport=tls</outbound-proxy-2>
+  <registration-interval>900</registration-interval>
   <register>yes</register>
   <audio-codecs>
     <audio-codec>opus/16000/1</audio-codec>
