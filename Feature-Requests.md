@@ -10,6 +10,7 @@ _Would need to copy Google's deprecated soft keyboard source code to baresip pro
 the soft keyboard.
 * Make registration interval configurable.
 * Add support for call recording.
+* Add support for two layer call and chat peer completion when the same contact has several tel: or sip: URIs.
 
 
 
