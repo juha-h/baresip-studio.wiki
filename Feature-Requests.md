@@ -7,6 +7,7 @@ _Can't be implemented, because backup files include objects from incompatible Ko
 _Would need to added to baresip lib first._
 * Implement custom soft keyboard for entering DTMF digits.
 _Will not implement due to its complexity.  Besides, several device vendors already include # and * in their numeric soft keyboards._
+* Implement adaptive icons (https://developer.android.com/develop/ui/views/launch/icon_design_adaptive).
 
 
 
