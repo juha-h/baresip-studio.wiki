@@ -1,6 +1,6 @@
-baresip apps use Material Design style user interface [icons](https://fonts.google.com/icons).
+baresip apps use [Material Design](https://fonts.google.com/icons) style user interface icons.
 
-Main Activity icons are as follows:
+**Main Activity Icons**
 
 ![record](https://github.com/juha-h/baresip-studio/blob/master/icons/recording.png) Record next call
 
@@ -18,9 +18,23 @@ Main Activity icons are as follows:
 
 ![dialpad](https://github.com/juha-h/baresip-studio/blob/master/icons/dialpad.png) Dialpad
 
+**Call Icons**
+
 ![call](https://github.com/juha-h/baresip-studio/blob/master/icons/call.png) Call
 
+![call](https://github.com/juha-h/baresip-studio/blob/master/icons/call_video.png) Video call
+
 ![hangup](https://github.com/juha-h/baresip-studio/blob/master/icons/hangup.png) Hangup
+
+![video_on](https://github.com/juha-h/baresip-studio/blob/master/icons/video_on.png) Video on
+
+![video_off](https://github.com/juha-h/baresip-studio/blob/master/icons/video_off.png) Video off
+
+![camera_front](https://github.com/juha-h/baresip-studio/blob/master/icons/camera_front.png) Front camera
+
+![camera_rear](https://github.com/juha-h/baresip-studio/blob/master/icons/camera_rear.png) Rear camera
+
+![screenshot](https://github.com/juha-h/baresip-studio/blob/master/icons/screenshot.png) Screenshot
 
 ![hold](https://github.com/juha-h/baresip-studio/blob/master/icons/hold.png) Call hold/resume
 
