@@ -14,6 +14,6 @@ If you experience a crash, try to find its cause and backtrace with command
 
 or, if you have Android Studio NDK bundle installed and the crash happens in native code, you can get stack trace with command
 
-`adb logcat | /opt/Android/ndk/<ndk version>/prebuilt/linux-x86_64/bin/ndk-stack -sym /usr/src/baresip-studio/app/build/intermediates/cmake/debug/obj/arm64-v8a`
+`adb logcat | /opt/Android/ndk/<ndk version>/prebuilt/linux-x86_64/bin/ndk-stack -sym /usr/src/baresip-studio/app/build/intermediates/cxx/Debug/<random string>/obj/arm64-v8a/`
 
 I don't know anything about Windows or macOS, but I suspect that a software package similar to Linux `adb` is available for them too.
