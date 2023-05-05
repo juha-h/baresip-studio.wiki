@@ -1,4 +1,4 @@
-In order to debug baresip related issues, in baresip Settings check Debug and (if needed) SIP Trace. Then on your Android device, enable developer mode and in Developer Options, enable USB Debugging.
+In order to debug baresip related issues, in baresip Settings check Debug and (if the issue is related to SIP request/replies) SIP Trace. Then on your Android device, enable developer mode and in Developer Options, enable USB Debugging.
 
 On your Linux device, install `adb` (Android Debug Bridge) package.
 
