@@ -46,4 +46,7 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 ![info](https://github.com/juha-h/baresip-studio/blob/master/icons/info.png) Call info
 
+**Call History Icons**
+
+![call_up](https://box.tutpro.com/tmp/call_up.png) Call initiated
 
