@@ -48,7 +48,7 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 **Call History Icons**
 
-![call_up](https://tutpro.com/tmp/call_up.png) Call made
+![call_up](https://tutpro.com/tmp/call_up.png) Call made (green/yellow/red = accepted/no answer/rejected)
 
-![call_down](https://tutpro.com/tmp/call_down.png) Call received
+![call_down](https://tutpro.com/tmp/call_down.png) Call received (green/yellow/red = accepted/no answer/rejected)
 
