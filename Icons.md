@@ -20,9 +20,9 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 **Call Icons**
 
-![call](https://github.com/juha-h/baresip-studio/blob/master/icons/call.png) Call
+![call](https://box.tutpro.com/tmp/call.png) Call
 
-![call](https://github.com/juha-h/baresip-studio/blob/master/icons/call_video.png) Video call
+![call_video](https://box.tutpro.com/tmp/call_video.png) Video call
 
 ![hangup](https://github.com/juha-h/baresip-studio/blob/master/icons/hangup.png) Hangup
 
