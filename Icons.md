@@ -2,7 +2,7 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 **Main Activity Icons**
 
-![record](https://github.com/juha-h/baresip-studio/blob/master/icons/recording.png) Record next call. Recorded call can be listened on Call History/Call Details page by touching bold faced Duration of the call.
+![record](https://github.com/juha-h/baresip-studio/blob/master/icons/recording.png) Record next call. Recorded call can be listened on Call History/Call Details page by touching accent colored Duration of the call.
 
 ![mic](https://github.com/juha-h/baresip-studio/blob/master/icons/mic.png) Microphone on/off
 
