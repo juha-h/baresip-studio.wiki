@@ -8,7 +8,9 @@ You can then view baresip app related debug messages and, if `SIP Trace` is enab
 
 `adb shell 'logcat --pid=$(pidof -s <package name>)'`
 
-where <package name> is `com.tutpro.baresip` or `com.tutpro.baresip.plus`.
+where <package name> is `com.tutpro.baresip` or `com.tutpro.baresip.plus`, or with command
+
+`adb logcat | grep Baresip`
 
 If you have Android Studio NDK bundle installed and the crash happens in native code, you can get stack trace with command
 
