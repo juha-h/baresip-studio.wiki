@@ -8,6 +8,7 @@ _Would need to added to baresip lib first._
 * Implement custom soft keyboard for entering DTMF digits.
 _Will not implement due to its complexity.  Besides, several device vendors already include # and * in their numeric soft keyboards._
 * Add tooltip help text to the icons.
+* Make baresip an Android [calling app](https://developer.android.com/develop/connectivity/telecom/selfManaged) according to the telecom framework
 
 
 
