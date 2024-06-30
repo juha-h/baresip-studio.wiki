@@ -16,7 +16,7 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 ![history](https://github.com/juha-h/baresip-studio/blob/master/icons/history.png) Calls
 
-![dialpad](https://github.com/juha-h/baresip-studio/blob/master/icons/dialpad.png) Dialpad on/off
+![dialpad](https://github.com/juha-h/baresip-studio/blob/master/icons/dialpad.png) Toggle between dialpad/soft keyboard
 
 **Call Icons**
 
