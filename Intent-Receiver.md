@@ -25,4 +25,14 @@ Package: com.tutpro.baresip
 Action: com.tutpro.baresip.QUIT
 Package: com.tutpro.baresip
 ```
-
+It is also possible to start baresip[+] from other apps like this:
+```
+val intent = Intent(Intent.ACTION_MAIN)
+intent.setComponent(
+    ComponentName(
+        "com.tutpro.baresip[.plus]",
+        "com.tutpro.baresip[.plus].MainActivity"
+    )
+)
+startActivity(intent)
+```
