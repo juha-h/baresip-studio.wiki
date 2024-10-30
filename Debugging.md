@@ -1,10 +1,10 @@
 In order to debug baresip related issues, in baresip Settings check `Debug` and (if the issue is related to SIP request/replies) `SIP Trace`. Then on your Android device, enable developer mode and in Developer Options, enable USB Debugging.
 
-On your Linux device (I don't know anything about Windows or macOS), install `adb` (Android Debug Bridge) package.
+After these actions, debug messages and, if `SIP Trace` is enabled, SIP requests/replies, so far produced by your baresip process can be written to a file on your Android device by selecting `Logcat` from baresip app's main menu.
 
-Connect your Android device to your Linux device using USB cable or WiFi.
+If you have a Linux device (I don't know anything about Windows or macOS), you can install `adb` (Android Debug Bridge) package and connect your Android device to your Linux device using USB cable or WiFi.
 
-You can then view baresip app related debug messages and, if `SIP Trace` is enabled, SIP requests/replies with command
+After these actions, you can view debug messages and, if `SIP Trace` is enabled, SIP requests/replies produced by your baresip process with command
 
 `adb shell 'logcat --pid=$(pidof -s <package name>)'`
 
