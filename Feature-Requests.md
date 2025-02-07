@@ -10,6 +10,7 @@ _Will not implement due to its complexity.  Besides, several device vendors alre
 * Add tooltip help text to the icons.
 * Make baresip an Android [calling app](https://developer.android.com/develop/connectivity/telecom/selfManaged) according to the telecom framework
 * Activate (register) an account only when device is connected to given WiFI SSDI(s)
+* Import/Export of Call log and SMS/MMS records
 
 
 
