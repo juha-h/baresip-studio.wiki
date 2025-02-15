@@ -12,6 +12,8 @@ _Will not implement due to its complexity.  Besides, several device vendors alre
 * Activate (register) an account only when device is connected to given WiFI SSDI(s)
 * Import/Export of Call log and SMS/MMS records
 * Add clear symbol (x) to "Call to ..." field
+* Add Setting to choose the default keyboard style (numeric or text) in the "Call to ..." field
+
 
 
 
