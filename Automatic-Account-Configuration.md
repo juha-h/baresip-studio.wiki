@@ -47,7 +47,6 @@ Below is an example `account_config.xml` file.
   </audio-codecs>
   <video-codecs>
     <video-codec>VP9</video-codec>
-    <video-codec>H265</video-codec>
     <video-codec>VP8</video-codec>
     <video-codec>H264</video-codec>
     <video-codec>AV1</video-codec>
@@ -55,7 +54,6 @@ Below is an example `account_config.xml` file.
   <media-encoding>ZRTP</media-encoding>
   <media-nat>STUN</media-nat>
   <stun-turn-server>stun:stun.l.google.com:19302</stun-turn-server>
-  <voicemail-uri>sip:voicemail@example.com</voicemail-uri>
   <prefer-ipv6-media>yes</prefer-ipv6-media>
   <dtmf-mode>sip-info</dtmf-mode>
   <answer-mode>manual</answer-mode>
