@@ -11,6 +11,7 @@ _Would need to added to baresip lib first._
 * Import/Export of Call log and SMS/MMS records
 * Add Setting to choose the default keyboard style (numeric or text) in the "Call to ..." field
 * Stop/start baresip when switching users _My device does not support multiple users._
+* Add possibility to switch accounts using left/right swipe.
 
 
 
