@@ -1,5 +1,4 @@
-* Allow restoring of backup made using baresip with baresip+.
-_Can't be implemented, because backup files include objects from incompatible Kotlin classes_
+* Add setting for selecting ring tone to replace the default one.
 * Allow enabling/disabling a video direction when call is placed/answered and during call.
 * Allow enabling/disabling selfview during call.
 * Add support for other message media types than the current "text/plain".
@@ -11,6 +10,8 @@ _Would need to added to baresip lib first._
 * Import/Export of Call log and SMS/MMS records
 * Add Setting to choose the default keyboard style (numeric or text) in the "Call to ..." field
 * Stop/start baresip when switching users _My device does not support multiple users._
+* Allow restoring of backup made using baresip with baresip+.
+_Can't be implemented, because backup files include objects from incompatible Kotlin classes_
 
 
 
