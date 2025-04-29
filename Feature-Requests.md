@@ -3,11 +3,9 @@
 * Add support for other message media types than the current "text/plain".
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path].
 _Would need to added to baresip lib first._
-* Add tooltip help text to the icons.
 * Make baresip an Android [calling app](https://developer.android.com/develop/connectivity/telecom/selfManaged) according to the telecom framework
 * Activate (register) an account only when device is connected to given WiFI SSDI(s)
-* Import/Export of Call log and SMS/MMS records
-* Add Setting to choose the default keyboard style (numeric or text) in the "Call to ..." field
+* Import/Export of Call log and SMS/MMS records. _I have not found any standard format for such information._
 * Stop/start baresip when switching users _My device does not support multiple users._
 * Allow restoring of backup made using baresip with baresip+.
 _Can't be implemented, because backup files include objects from incompatible Kotlin classes_
