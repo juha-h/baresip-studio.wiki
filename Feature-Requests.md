@@ -1,3 +1,4 @@
+* Support double-tab word selection in new message text.
 * Allow enabling/disabling a video direction when call is placed/answered and during call.
 * Allow enabling/disabling selfview during call.
 * Add support for other message media types than the current "text/plain".
