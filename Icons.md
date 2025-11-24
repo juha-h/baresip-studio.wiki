@@ -22,17 +22,15 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 ![call](https://github.com/juha-h/baresip-studio/blob/master/icons/call.png) Make call
 
-![call_video](https://github.com/juha-h/baresip-studio/blob/master/icons/call_video.png) Make video call
+![call_video](https://github.com/juha-h/baresip-studio/blob/master/icons/call_video.png) Make video call or turn video on
 
 ![hangup](https://github.com/juha-h/baresip-studio/blob/master/icons/hangup.png) Hangup or reject call
 
-![video_on](https://github.com/juha-h/baresip-studio/blob/master/icons/video_on.png) Video on
+![video_off](https://github.com/juha-h/baresip-studio/blob/master/icons/video_off.png) Turn video off
 
-![video_off](https://github.com/juha-h/baresip-studio/blob/master/icons/video_off.png) Video off
+![camera_front](https://github.com/juha-h/baresip-studio/blob/master/icons/camera_front.png) Video camera front
 
-![camera_front](https://github.com/juha-h/baresip-studio/blob/master/icons/camera_front.png) Front camera
-
-![camera_rear](https://github.com/juha-h/baresip-studio/blob/master/icons/camera_rear.png) Rear camera
+![camera_rear](https://github.com/juha-h/baresip-studio/blob/master/icons/camera_rear.png) video camera back
 
 ![screenshot](https://github.com/juha-h/baresip-studio/blob/master/icons/screenshot.png) Screenshot
 
@@ -40,7 +38,7 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 ![transfer](https://github.com/juha-h/baresip-studio/blob/master/icons/transfer.png) Call transfer
 
-![secure](https://github.com/juha-h/baresip-studio/blob/master/icons/secure.png) Call (semi) secure
+![secure](https://github.com/juha-h/baresip-studio/blob/master/icons/secure.png) Call secure (green/yellow = peer verified/unverified)
 
 ![unsecure](https://github.com/juha-h/baresip-studio/blob/master/icons/unsecure.png) Call unsecure
 
