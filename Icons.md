@@ -24,9 +24,11 @@ baresip apps use [Material Design](https://fonts.google.com/icons) style user in
 
 ![call](https://github.com/juha-h/baresip-studio/blob/master/icons/call.png) Make call
 
-![call_video](https://github.com/juha-h/baresip-studio/blob/master/icons/call_video.png) Make video call or turn video on
+![call_video](https://github.com/juha-h/baresip-studio/blob/master/icons/call_video.png) Make video call
 
 ![hangup](https://github.com/juha-h/baresip-studio/blob/master/icons/hangup.png) Hangup or reject call
+
+![video_on](https://github.com/juha-h/baresip-studio/blob/master/icons/video_on.png) Turn video on
 
 ![video_off](https://github.com/juha-h/baresip-studio/blob/master/icons/video_off.png) Turn video off
 
