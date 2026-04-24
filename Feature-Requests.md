@@ -5,7 +5,6 @@
 * Add support for other message media types than the current "text/plain".
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path].
 _Would need to added to baresip lib first._
-* Make baresip an Android [calling app](https://developer.android.com/develop/connectivity/telecom/selfManaged) according to the telecom framework
 * Activate (register) an account only when device is connected to given WiFI SSDI(s)
 * Import/Export of Call log and SMS/MMS records. _I have not found any standard format for such information._
 * Stop/start baresip when switching users _My device does not support multiple users._
