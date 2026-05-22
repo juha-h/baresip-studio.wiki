@@ -10,6 +10,7 @@ _Would need to added to baresip lib first._
 * Stop/start baresip when switching users _My device does not support multiple users._
 * Allow restoring of backup made using baresip with baresip+.
 _Can't be implemented, because backup files include objects from incompatible Kotlin classes_
+* Make is possible to turn recording on/off during call.  _Would need to added to baresip lib first._
 
 
 
