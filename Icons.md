@@ -1,5 +1,9 @@
 baresip apps use [Material Design](https://fonts.google.com/icons) style user interface icons.
 
+**Status Notification Icon**
+
+![registration_status](https://github.com/juha-h/baresip-studio/blob/master/icons/circle.png) Account's registration status (white/yellow/green/red) = registering disabled/registering/registered/registering failed)
+
 **Main Activity Icons**
 
 ![recording_on](https://github.com/juha-h/baresip-studio/blob/master/icons/recording_on.png) Record next call.     Recorded call can be listened/saved on Call History/Call Details page by touching/long touching accent colored Duration of the call.
