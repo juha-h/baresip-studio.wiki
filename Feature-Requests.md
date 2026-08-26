@@ -6,8 +6,9 @@
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path].
 _Would need to added to baresip lib first._
 * Activate (register) an account only when device is connected to given WiFI SSDI(s)
+* Activate (register) an account only when device is using VPN
 * Import/Export of Call log and SMS/MMS records. _I have not found any standard format for such information._
-* Stop/start baresip when switching users. _My device does not support multiple users._
+* Stop/start baresip when switching users.
 * Allow restoring of backup made using baresip with baresip+.
 _Can't be implemented, because backup files include objects from incompatible Kotlin classes_
 * Make is possible to turn recording on/off during call.
