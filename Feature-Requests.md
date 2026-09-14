@@ -1,4 +1,5 @@
 * Add possibility to create a new account by copying most of the account configuration from an existing account.
+* Allow change of account's SIP URI. _Is not supported by baresip lib._
 * Support double-tab word selection in new message text.
 * Allow enabling/disabling a video direction when call is placed/answered and during call.
 * Allow enabling/disabling selfview during call.
