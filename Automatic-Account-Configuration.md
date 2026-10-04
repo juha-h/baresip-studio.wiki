@@ -27,7 +27,7 @@ File `account_config.xml` has the following format:
   <tel-provider>sip uri hostpart</tel-provider>
 </account-config>
 ```
-If a configuration item is not needed, it can be omitted.  See baresip app Account for possible `audio-codec`, `video-codec`,`media-encoding`, and `media-nat` values.
+If a configuration item is not needed, it can be omitted.  See baresip app Account for possible `audio-codec`, `video-codec`,`media-encoding`, and `media-nat` values. XML syntax errors are reported to logcat.
 
 Below is an example `account_config.xml` file.
 ```
