@@ -13,6 +13,7 @@ _Would need to added to baresip lib first._
 * Allow restoring of backup made using baresip with baresip+.
 _Can't be implemented, because backup files include objects from incompatible Kotlin classes_
 * Make is possible to turn recording on/off during call.
+* Embed Tailscale's tsnet to baresip app. _Would need to added to baresip lib first._
 
 
 
