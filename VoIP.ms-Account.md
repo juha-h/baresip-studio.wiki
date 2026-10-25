@@ -8,9 +8,9 @@ To `SIP URI of Proxy Server` field enter `<servername>;transport=<transport>`, w
 
 Turn on `Register` switch.
 
-For `Media Encryption` select SRTP and make sure that your voip.ms Main or Sub Account has Advanced setting `Encrypted SIP Traffic` enabled.
+For `Media Encryption` select SRTP-MAND and make sure that your voip.ms Main or Sub Account has Advanced setting `Encrypted SIP Traffic` enabled.
 
 If your voip.ms account has voicemail, you can access it by touching voicemail icon on baresip app's main page after you have entered `*97@<servername>` to `Voicemmail URI` field.
 
-_These instructions have not been tested yet, since I don't have a voip.ms account._
+_I don't have a voip.ms account.  Please report if you find errors in these instructions._
 
